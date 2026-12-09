@@ -1,0 +1,19 @@
+.env
+.env.local
+*.db
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.venv/
+backend/uploads/
+backend/generated_reports/
+frontend/node_modules/
+frontend/.next/
+frontend/tsconfig.tsbuildinfo
+*.log
+.claude/
+backend/insightflow.db
+
+# Your own datasets: keep them out of the repository
+/InsightFlow_Sample_Sales_Data.xlsx
+/Sample - Superstore.csv
